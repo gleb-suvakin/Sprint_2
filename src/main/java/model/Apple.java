@@ -1,4 +1,5 @@
 package model;
+import model.constans.Colour;
 import model.constans.Discount;
 
 public class Apple extends Food {
@@ -11,13 +12,9 @@ public class Apple extends Food {
         this.isVegetarian = true;
     }
 
-    public String getColour(){
-        return colour;
-    }
-
     @Override
     public double getDiscount(){
-        if(colour == "red"){
+        if(Colour.RED.equals(colour)){
             return Discount.RED_APPLES_DISCOUNT;
         }
         return 0;

@@ -1,6 +1,6 @@
 package model;
 
-public abstract class Food {
+public abstract class Food implements Discountable {
     protected int amount; //количество
     protected double price; //цена
     protected boolean isVegetarian; //является ли продукт вегетарианским

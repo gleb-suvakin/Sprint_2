@@ -11,8 +11,8 @@ public class Main {
         Food greenApple = new Apple(8, 60, Colour.GREEN);
         Food[] foods = {meat, redApple, greenApple};
         ShoppingCart cart = new ShoppingCart(foods);
-        System.out.println("Итоговая стоймость без скидок: " + cart.getTotalWithoutDiscount());
-        System.out.println("Итоговая стоймость с учетом скидок: " + cart.getTotalWithDiscount());
-        System.out.println("Итоговая стоймость вегетарианских продуктов: " + cart.getVegetarianTotal());
+        System.out.println("Итоговая стоимость без скидок: " + cart.getTotalWithoutDiscount());
+        System.out.println("Итоговая стоимость с учетом скидок: " + cart.getTotalWithDiscount());
+        System.out.println("Итоговая стоимость вегетарианских продуктов: " + cart.getVegetarianTotal());
     }
 }

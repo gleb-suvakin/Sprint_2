@@ -12,8 +12,8 @@ public class ShoppingCart {
     //Общая сумма без скидки
     public double getTotalWithoutDiscount(){
         double sum = 0;
-        for (int i=0; i < foods.length; i++){
-            sum = sum + (foods[i].getAmount()*foods[i].getPrice());
+        for (Food food : foods) {
+            sum = sum + (food.getAmount() * food.getPrice());
         }
         return sum;
     }
@@ -24,7 +24,7 @@ public class ShoppingCart {
         for (int i=0; i < foods.length; i++){
             double itemTotal = foods[i].getAmount() * foods[i].getPrice();
             double discount = foods[i].getDiscount();
-            sum = itemTotal - (itemTotal * discount / 100);
+            sum = sum + (itemTotal - (itemTotal * discount / 100));
         }
         return sum;
     }
